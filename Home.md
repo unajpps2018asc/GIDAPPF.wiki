@@ -4,7 +4,8 @@ Teniendo un linux con las siguientes dependencias:
 * ruby
 * docker
 * docker-compose
-Se instala el framework orats
+* git
+Se clona el proyecto con
 ***
 
 $ gem install orats
