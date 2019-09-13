@@ -37,7 +37,7 @@ RAILS_ENV=development
 LOG_LEVEL=debug
 
 RAILS_SERVE_STATIC_FILES=true
-# RAILS_MASTER_KEY=32cars.UncommentWhenNotExistFile:config/master.key
+# RAILS_MASTER_KEY=32chars.UncommentWhenNotExistFile:config/master.key
 
 # You would typically use `rails secret` to generate a secure token. It is
 # critical that you keep this value private in production.
@@ -70,11 +70,11 @@ POSTGRES_PASSWORD=typethepassword
 
 # The database name will automatically get the Rails environment appended to it
 # such as: gidappf_development or gidappf_production.
-DATABASE_URL=postgresql://gidappf:yourpassword@postgres:5432/gidappf?encoding=utf8&pool=5&timeout=5000
+DATABASE_URL=postgresql://gidappf:typethepassword@postgres:5432/gidappf?encoding=utf8&pool=5&timeout=5000
 
 # The full Redis URL for the Redis cache.
-REDIS_PASSWORD=yourpassword
-REDIS_CACHE_URL=redis://:yourpassword@redis:6379/0
+REDIS_PASSWORD=typethepassword
+REDIS_CACHE_URL=redis://:typethepassword@redis:6379/0
 
 # The namespace used by the Redis cache.
 REDIS_CACHE_NAMESPACE=cache
@@ -136,7 +136,7 @@ Luego arrancar el proyecto con:
 ***
 * AHORA SE PUEDE VISITAR EL SITIO http://localhost:3000 y crear el primmer usuario admin.
 ***
-* Si es necesario poblar de datos el sistema en segundo plano es posible. Para ello hay que editar el archivo gidappf/db/seeds/populate_show.rb convenientemente y luego ejecutar el siguiente comando:
+* Si es necesario poblar de datos el sistema en segundo plano es posible. Para ello hay que editar el archivo [gidappf/db/seeds/populate_show.rb](https://github.com/unajpps2018asc/GIDAPPF/blob/master/gidappf/db/seeds/populate_show.rb) convenientemente y luego ejecutar el siguiente comando:
 ``` [bash]
   $ docker-compose exec --user "$(id -u):$(id -g)" website rake db:seed:populate_show && docker-compose exec --user "$(id -u):$(id -g)"  website rake documents_collector:schedule_init
 ```
