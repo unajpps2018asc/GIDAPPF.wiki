@@ -20,9 +20,9 @@ $ cd GIDAPPF/gidappf
 GENERAR UN ARCHIVO .env en ésta carpeta. Debe ser compatiblle con Rails 5, postgres, redis, cable y sideqick.
 Luego arrancar el proyecto con:
 ***
-
-$ docker-compose up --build
-
+``` [bash]
+  $ docker-compose up --build -d && docker-compose exec --user "$(id -u):$(id -g)" website rails db:setup && docker-compose exec --user "$(id -u):$(id -g)" website rake documents_collector:schedule_init && docker-compose exec website cp /usr/share/zoneinfo/America/Argentina/Buenos_Aires /etc/localtime && sudo rm -r storage/!
+```
 ***
 Luego en una segunda terminal, se reinicia la base de datos:
 ***
