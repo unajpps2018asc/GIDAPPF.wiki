@@ -135,4 +135,14 @@ Luego arrancar el proyecto con:
 ```
 ***
 * AHORA SE PUEDE VISITAR EL SITIO http://localhost:3000 y crear el primmer usuario admin.
+***
+* Si es necesario poblar de datos el sistema en segundo plano es posible. Para ello hay que editar el archivo gidappf/db/seeds/populate_show.rb convenientemente y luego ejecutar el siguiente comando:
+``` [bash]
+  $ docker-compose exec --user "$(id -u):$(id -g)" website rake db:seed:populate_show && docker-compose exec --user "$(id -u):$(id -g)"  website rake documents_collector:schedule_init
+```
+* Si se apaga el servidor anfitrión y es necesario reiniciar el sistema, ejecutar en la terminal:
+``` [bash]
+  $ docker-compose up -d && docker-compose exec --user "$(id -u):$(id -g)"  website rake documents_collector:schedule_init
+```
+
 
