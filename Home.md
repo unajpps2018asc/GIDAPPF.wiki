@@ -1,7 +1,6 @@
 Welcome to the GIDAPPF wiki!
 ***
 Teniendo un linux con las siguientes dependencias:
-* ruby
 * docker
 * docker-compose
 * git
