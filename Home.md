@@ -11,7 +11,7 @@
   $ systemctl start docker #(para encender el proceso de docker si no se habilito antes)
 ```
 ***
-GENERAR UN ARCHIVO **gidappf/.env**, debe ser compatible con Rails 5, postgres, redis, cable y sideqick.
+GENERAR UN ARCHIVO **gidappf/.env**, debe ser compatible con Rails 5, postgres, redis, cable y sidekiq.
 Por ejemplo:
 ### .env
 ``` [bash]
