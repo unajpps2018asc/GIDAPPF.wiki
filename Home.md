@@ -1,25 +1,19 @@
-Welcome to the GIDAPPF wiki!
-***
-Teniendo un linux con las siguientes dependencias:
+# GIDAPPF wiki
+## Teniendo un linux con las siguientes dependencias:
 * docker
 * docker-compose
 * git
+
+**Se clona el proyecto con**
+``` [bash]
+  $ systemctl start docker #(para encender el proceso de docker si no se habilito antes)
+  $ git clone https://github.com/unajpps2018asc/GIDAPPF.git
+  $ cd GIDAPPF/gidappf
+```
 ***
-Se clona el proyecto con
-***
-$ git clone https://github.com/unajpps2018asc/GIDAPPF.git
-***
-Siendo un usuario perteneciente al grupo docker, se inicia el proceso docker con:
-***
-$ sudo systemctl start docker
-***
-Luego se entra al directorio de la composición docker del proyecto
-***
-$ cd GIDAPPF/gidappf
-***
-GENERAR UN ARCHIVO .env en ésta carpeta. Debe ser compatiblle con Rails 5, postgres, redis, cable y sideqick.
+GENERAR UN ARCHIVO **gidappf/.env**, debe ser compatible con Rails 5, postgres, redis, cable y sideqick.
 Por ejemplo:
-***
+### .env
 ``` [bash]
 TZ=America/Argentina/Buenos_Aires
 
