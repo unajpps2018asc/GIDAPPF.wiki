@@ -123,13 +123,11 @@ ACTION_CABLE_ALLOWED_REQUEST_ORIGINS=http:\/\/localhost*
 ```
 ***
 Luego arrancar el proyecto con:
-***
 ``` [bash]
   $ docker-compose up --build -d && docker-compose exec --user "$(id -u):$(id -g)" website rails db:setup && docker-compose exec --user "$(id -u):$(id -g)" website rake documents_collector:schedule_init && docker-compose exec website cp /usr/share/zoneinfo/America/Argentina/Buenos_Aires /etc/localtime && sudo rm -r storage/!
 ```
 ***
 * AHORA SE PUEDE VISITAR EL SITIO http://localhost:3000 y crear el primmer usuario admin.
-***
 * Si es necesario poblar de datos el sistema en segundo plano es posible. Para ello hay que editar el archivo [gidappf/db/seeds/populate_show.rb](https://github.com/unajpps2018asc/GIDAPPF/blob/master/gidappf/db/seeds/populate_show.rb) convenientemente y luego ejecutar el siguiente comando:
 ``` [bash]
   $ docker-compose exec --user "$(id -u):$(id -g)" website rake db:seed:populate_show && docker-compose exec --user "$(id -u):$(id -g)"  website rake documents_collector:schedule_init
