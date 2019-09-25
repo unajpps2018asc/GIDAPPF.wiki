@@ -100,7 +100,7 @@ ACTION_CABLE_ALLOWED_REQUEST_ORIGINS=http:\/\/localhost*
 ***
 Luego arrancar el proyecto con:
 ``` [bash]
-  $ docker-compose up --build -d && docker-compose exec --user "$(id -u):$(id -g)" website rails db:setup && docker-compose exec --user "$(id -u):$(id -g)" website rake documents_collector:schedule_init && docker-compose exec website cp /usr/share/zoneinfo/America/Argentina/Buenos_Aires /etc/localtime && sudo rm -r storage/!
+  $ docker-compose up --build -d && docker-compose exec --user "$(id -u):$(id -g)" website rails db:setup && sudo rm -r storage/!
 ```
 ***
 * AHORA SE PUEDE VISITAR EL SITIO http://localhost:3000 y crear el primmer usuario admin.
@@ -110,7 +110,7 @@ Luego arrancar el proyecto con:
 ```
 * Si se apaga el servidor anfitrión y es necesario reiniciar el sistema, ejecutar en la terminal:
 ``` [bash]
-  $ docker-compose up -d && docker-compose exec --user "$(id -u):$(id -g)"  website rake documents_collector:schedule_init
+  $ docker-compose up -d
 ```
 
 
