@@ -100,7 +100,7 @@ ACTION_CABLE_ALLOWED_REQUEST_ORIGINS=http:\/\/localhost*
 ***
 Luego arrancar el proyecto con:
 ``` [bash]
-  $ docker-compose up --build -d && docker-compose exec --user "$(id -u):$(id -g)" website rails db:setup && sudo rm -r storage/!
+  $ docker-compose up --build -d && docker-compose exec --user "$(id -u):$(id -g)" website rails db:setup && sudo rm -r storage/!(seeds)
 ```
 ***
 * AHORA SE PUEDE VISITAR EL SITIO http://localhost:3000 y crear el primmer usuario admin.
